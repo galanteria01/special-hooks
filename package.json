@@ -1,41 +1,229 @@
 {
   "name": "special-hooks",
-  "version": "0.5.0",
+  "version": "1.0.0",
+  "description": "A lightweight, tree-shakeable, zero-dependency collection of essential React hooks written in TypeScript.",
+  "author": "Shoury Sharma",
+  "license": "Apache-2.0",
   "keywords": [
     "hooks",
-    "special",
-    "special-hooks",
     "react",
-    "typescript"
+    "react-hooks",
+    "typescript",
+    "special-hooks",
+    "use",
+    "tree-shakeable",
+    "ssr"
   ],
-  "main": "dist/index.js",
-  "module": "dist/index.es.js",
-  "types": "dist/index.d.ts",
-  "jsnext:main": "dist/index.es.js",
-  "description": "A library for creating special hooks",
-  "author": "Shoury Sharma",
   "repository": {
     "type": "git",
     "url": "https://github.com/galanteria01/special-hooks.git"
   },
-  "license": "Apache",
-  "dependencies": {
-    "copy-to-clipboard": "^3.3.1"
+  "homepage": "https://github.com/galanteria01/special-hooks#readme",
+  "bugs": {
+    "url": "https://github.com/galanteria01/special-hooks/issues"
   },
-  "peerDependencies": {
-    "react": "^18.1.0",
-    "react-dom": "^18.1.0"
+  "main": "dist/cjs/index.js",
+  "module": "dist/esm/index.mjs",
+  "types": "dist/types/index.d.ts",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/esm/index.mjs",
+      "require": "./dist/cjs/index.js"
+    },
+    "./use-counter": {
+      "types": "./dist/types/hooks/state/use-counter/use-counter.d.ts",
+      "import": "./dist/esm/hooks/state/use-counter/use-counter.mjs",
+      "require": "./dist/cjs/hooks/state/use-counter/use-counter.js"
+    },
+    "./use-toggle": {
+      "types": "./dist/types/hooks/state/use-toggle/use-toggle.d.ts",
+      "import": "./dist/esm/hooks/state/use-toggle/use-toggle.mjs",
+      "require": "./dist/cjs/hooks/state/use-toggle/use-toggle.js"
+    },
+    "./use-previous": {
+      "types": "./dist/types/hooks/state/use-previous/use-previous.d.ts",
+      "import": "./dist/esm/hooks/state/use-previous/use-previous.mjs",
+      "require": "./dist/cjs/hooks/state/use-previous/use-previous.js"
+    },
+    "./use-step": {
+      "types": "./dist/types/hooks/state/use-step/use-step.d.ts",
+      "import": "./dist/esm/hooks/state/use-step/use-step.mjs",
+      "require": "./dist/cjs/hooks/state/use-step/use-step.js"
+    },
+    "./use-debounce": {
+      "types": "./dist/types/hooks/state/use-debounce/use-debounce.d.ts",
+      "import": "./dist/esm/hooks/state/use-debounce/use-debounce.mjs",
+      "require": "./dist/cjs/hooks/state/use-debounce/use-debounce.js"
+    },
+    "./use-throttle": {
+      "types": "./dist/types/hooks/state/use-throttle/use-throttle.d.ts",
+      "import": "./dist/esm/hooks/state/use-throttle/use-throttle.mjs",
+      "require": "./dist/cjs/hooks/state/use-throttle/use-throttle.js"
+    },
+    "./use-debounced-callback": {
+      "types": "./dist/types/hooks/state/use-debounced-callback/use-debounced-callback.d.ts",
+      "import": "./dist/esm/hooks/state/use-debounced-callback/use-debounced-callback.mjs",
+      "require": "./dist/cjs/hooks/state/use-debounced-callback/use-debounced-callback.js"
+    },
+    "./use-local-storage": {
+      "types": "./dist/types/hooks/storage/use-local-storage/use-local-storage.d.ts",
+      "import": "./dist/esm/hooks/storage/use-local-storage/use-local-storage.mjs",
+      "require": "./dist/cjs/hooks/storage/use-local-storage/use-local-storage.js"
+    },
+    "./use-session-storage": {
+      "types": "./dist/types/hooks/storage/use-session-storage/use-session-storage.d.ts",
+      "import": "./dist/esm/hooks/storage/use-session-storage/use-session-storage.mjs",
+      "require": "./dist/cjs/hooks/storage/use-session-storage/use-session-storage.js"
+    },
+    "./use-fetch": {
+      "types": "./dist/types/hooks/data/use-fetch/use-fetch.d.ts",
+      "import": "./dist/esm/hooks/data/use-fetch/use-fetch.mjs",
+      "require": "./dist/cjs/hooks/data/use-fetch/use-fetch.js"
+    },
+    "./use-async": {
+      "types": "./dist/types/hooks/data/use-async/use-async.d.ts",
+      "import": "./dist/esm/hooks/data/use-async/use-async.mjs",
+      "require": "./dist/cjs/hooks/data/use-async/use-async.js"
+    },
+    "./use-table": {
+      "types": "./dist/types/hooks/data/use-table/use-table.d.ts",
+      "import": "./dist/esm/hooks/data/use-table/use-table.mjs",
+      "require": "./dist/cjs/hooks/data/use-table/use-table.js"
+    },
+    "./use-validate-email": {
+      "types": "./dist/types/hooks/data/use-validate-email/use-validate-email.d.ts",
+      "import": "./dist/esm/hooks/data/use-validate-email/use-validate-email.mjs",
+      "require": "./dist/cjs/hooks/data/use-validate-email/use-validate-email.js"
+    },
+    "./use-click-outside": {
+      "types": "./dist/types/hooks/ui/use-click-outside/use-click-outside.d.ts",
+      "import": "./dist/esm/hooks/ui/use-click-outside/use-click-outside.mjs",
+      "require": "./dist/cjs/hooks/ui/use-click-outside/use-click-outside.js"
+    },
+    "./use-hover": {
+      "types": "./dist/types/hooks/ui/use-hover/use-hover.d.ts",
+      "import": "./dist/esm/hooks/ui/use-hover/use-hover.mjs",
+      "require": "./dist/cjs/hooks/ui/use-hover/use-hover.js"
+    },
+    "./use-media-query": {
+      "types": "./dist/types/hooks/ui/use-media-query/use-media-query.d.ts",
+      "import": "./dist/esm/hooks/ui/use-media-query/use-media-query.mjs",
+      "require": "./dist/cjs/hooks/ui/use-media-query/use-media-query.js"
+    },
+    "./use-window-size": {
+      "types": "./dist/types/hooks/ui/use-window-size/use-window-size.d.ts",
+      "import": "./dist/esm/hooks/ui/use-window-size/use-window-size.mjs",
+      "require": "./dist/cjs/hooks/ui/use-window-size/use-window-size.js"
+    },
+    "./use-element-size": {
+      "types": "./dist/types/hooks/ui/use-element-size/use-element-size.d.ts",
+      "import": "./dist/esm/hooks/ui/use-element-size/use-element-size.mjs",
+      "require": "./dist/cjs/hooks/ui/use-element-size/use-element-size.js"
+    },
+    "./use-intersection-observer": {
+      "types": "./dist/types/hooks/ui/use-intersection-observer/use-intersection-observer.d.ts",
+      "import": "./dist/esm/hooks/ui/use-intersection-observer/use-intersection-observer.mjs",
+      "require": "./dist/cjs/hooks/ui/use-intersection-observer/use-intersection-observer.js"
+    },
+    "./use-scroll-lock": {
+      "types": "./dist/types/hooks/ui/use-scroll-lock/use-scroll-lock.d.ts",
+      "import": "./dist/esm/hooks/ui/use-scroll-lock/use-scroll-lock.mjs",
+      "require": "./dist/cjs/hooks/ui/use-scroll-lock/use-scroll-lock.js"
+    },
+    "./use-auto-scroll": {
+      "types": "./dist/types/hooks/ui/use-auto-scroll/use-auto-scroll.d.ts",
+      "import": "./dist/esm/hooks/ui/use-auto-scroll/use-auto-scroll.mjs",
+      "require": "./dist/cjs/hooks/ui/use-auto-scroll/use-auto-scroll.js"
+    },
+    "./use-overflow": {
+      "types": "./dist/types/hooks/ui/use-overflow/use-overflow.d.ts",
+      "import": "./dist/esm/hooks/ui/use-overflow/use-overflow.mjs",
+      "require": "./dist/cjs/hooks/ui/use-overflow/use-overflow.js"
+    },
+    "./use-theme": {
+      "types": "./dist/types/hooks/ui/use-theme/use-theme.d.ts",
+      "import": "./dist/esm/hooks/ui/use-theme/use-theme.mjs",
+      "require": "./dist/cjs/hooks/ui/use-theme/use-theme.js"
+    },
+    "./use-document-title": {
+      "types": "./dist/types/hooks/ui/use-document-title/use-document-title.d.ts",
+      "import": "./dist/esm/hooks/ui/use-document-title/use-document-title.mjs",
+      "require": "./dist/cjs/hooks/ui/use-document-title/use-document-title.js"
+    },
+    "./use-copy-to-clipboard": {
+      "types": "./dist/types/hooks/ui/use-copy-to-clipboard/use-copy-to-clipboard.d.ts",
+      "import": "./dist/esm/hooks/ui/use-copy-to-clipboard/use-copy-to-clipboard.mjs",
+      "require": "./dist/cjs/hooks/ui/use-copy-to-clipboard/use-copy-to-clipboard.js"
+    },
+    "./use-interval": {
+      "types": "./dist/types/hooks/lifecycle/use-interval/use-interval.d.ts",
+      "import": "./dist/esm/hooks/lifecycle/use-interval/use-interval.mjs",
+      "require": "./dist/cjs/hooks/lifecycle/use-interval/use-interval.js"
+    },
+    "./use-timeout": {
+      "types": "./dist/types/hooks/lifecycle/use-timeout/use-timeout.d.ts",
+      "import": "./dist/esm/hooks/lifecycle/use-timeout/use-timeout.mjs",
+      "require": "./dist/cjs/hooks/lifecycle/use-timeout/use-timeout.js"
+    },
+    "./use-update-effect": {
+      "types": "./dist/types/hooks/lifecycle/use-update-effect/use-update-effect.d.ts",
+      "import": "./dist/esm/hooks/lifecycle/use-update-effect/use-update-effect.mjs",
+      "require": "./dist/cjs/hooks/lifecycle/use-update-effect/use-update-effect.js"
+    },
+    "./use-is-mounted": {
+      "types": "./dist/types/hooks/lifecycle/use-is-mounted/use-is-mounted.d.ts",
+      "import": "./dist/esm/hooks/lifecycle/use-is-mounted/use-is-mounted.mjs",
+      "require": "./dist/cjs/hooks/lifecycle/use-is-mounted/use-is-mounted.js"
+    },
+    "./use-event-listener": {
+      "types": "./dist/types/hooks/lifecycle/use-event-listener/use-event-listener.d.ts",
+      "import": "./dist/esm/hooks/lifecycle/use-event-listener/use-event-listener.mjs",
+      "require": "./dist/cjs/hooks/lifecycle/use-event-listener/use-event-listener.js"
+    },
+    "./use-network-state": {
+      "types": "./dist/types/hooks/network/use-network-state/use-network-state.d.ts",
+      "import": "./dist/esm/hooks/network/use-network-state/use-network-state.mjs",
+      "require": "./dist/cjs/hooks/network/use-network-state/use-network-state.js"
+    },
+    "./package.json": "./package.json"
   },
   "scripts": {
-    "test": "jest --watchAll",
-    "build": "rollup -c && tsc -d --emitDeclarationOnly --noEmit false --declarationDir dist"
+    "clean": "rm -rf dist",
+    "build": "npm run clean && rollup -c && npm run build:types",
+    "build:types": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "size": "size-limit",
+    "prepublishOnly": "npm run build"
   },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
   },
+  "size-limit": [
+    {
+      "name": "useToggle",
+      "path": "dist/esm/hooks/state/use-toggle/use-toggle.mjs",
+      "limit": "500 B"
+    },
+    {
+      "name": "useFetch",
+      "path": "dist/esm/hooks/data/use-fetch/use-fetch.mjs",
+      "limit": "2 kB"
+    },
+    {
+      "name": "whole library (barrel)",
+      "path": "dist/esm/index.mjs",
+      "limit": "10 kB"
+    }
+  ],
   "devDependencies": {
     "@babel/cli": "^7.17.10",
     "@babel/core": "^7.18.2",
@@ -46,6 +234,7 @@
     "@rollup/plugin-node-resolve": "^13.3.0",
     "@rollup/plugin-typescript": "^8.3.3",
     "@rollup/plugin-url": "^7.0.0",
+    "@size-limit/preset-small-lib": "^11.0.0",
     "@testing-library/jest-dom": "^5.16.4",
     "@testing-library/react": "^13.3.0",
     "@testing-library/user-event": "^13.5.0",
@@ -57,6 +246,7 @@
     "jest-environment-jsdom": "^29.7.0",
     "rollup": "^2.75.6",
     "rollup-plugin-peer-deps-external": "^2.2.4",
+    "size-limit": "^11.0.0",
     "ts-jest": "^29.1.1",
     "tslib": "^2.4.0",
     "typescript": "^4.7.3",
