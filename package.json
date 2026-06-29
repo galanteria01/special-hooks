@@ -1,6 +1,6 @@
 {
   "name": "special-hooks",
-  "version": "1.0.0",
+  "version": "2.0.1",
   "description": "A lightweight, tree-shakeable, zero-dependency collection of essential React hooks written in TypeScript.",
   "author": "Shoury Sharma",
   "license": "Apache-2.0",
@@ -26,6 +26,10 @@
   "module": "dist/esm/index.mjs",
   "types": "dist/types/index.d.ts",
   "sideEffects": false,
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
   "files": [
     "dist"
   ],

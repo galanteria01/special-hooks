@@ -322,9 +322,9 @@ const { online, effectiveType, downlink } = useNetworkState();
 const isOnline = useOnline();
 ```
 
-## Migration to 1.0
+## Migration to 2.0
 
-1.0 is a ground-up rewrite. Notable breaking changes:
+2.0 is a ground-up rewrite. Notable breaking changes:
 
 - **Removed hooks**: `useRandomEmails`, `useRandomColors`, `useDateTime`, and `useCardType` were removed (low utility / buggy).
 - **`useCopyToClipboard`** now returns `{ copied, error, copy }` (was `[copied, handleCopy]`) and no longer depends on `copy-to-clipboard`.
